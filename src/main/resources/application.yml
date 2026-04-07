@@ -1,0 +1,21 @@
+##https://spring.io/blog/2020/08/14/config-file-processing-in-spring-boot-2-4
+#服务器配置（仅在SpringBoot内有效，外部Tomcat等容器无效）
+server:
+  #服务器HTTP端口
+  port: 18088
+  #编码配置
+  servlet:
+    encoding:
+      charset: UTF-8
+
+#Spring配置
+spring:
+  #JSON配置
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    default-property-inclusion: NON_EMPTY
+
+#IP库路径
+ty:
+  ip-db-path: /opt/data/ip/qqwry.dat

@@ -1,0 +1,65 @@
+body {
+    background-color: #092525;
+}
+.fill {
+    width: 100vw;
+    height: 100vh;
+}
+.bgcontainer {
+    background: url("../images/bg.jpg") no-repeat;
+    background-size: cover;
+    opacity: 0.3;
+    position: fixed;
+    z-index: 9;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    color: #83f352;
+    font-family: Bitwise, monospace;
+    font-weight: bold;
+    text-shadow: 0.4em 0.4em 0.8em #83f352;
+    position: fixed;
+    z-index: 10;
+}
+.main {
+    text-align: center;
+}
+.main p {
+    font-size: 3em;
+}
+.main input, .main button {
+    font-size: 1.5em;
+    padding: 10px;
+    margin: 10px;
+    background-color: transparent;
+    border-radius: 8px;
+    border: 1px solid #83f352;
+    color: #83f352;
+}
+.main input {
+    min-width: 500px;
+}
+
+@media screen and (min-width: 1000px) {
+    .main {
+        margin-top: 100px;
+    }
+}
+@media screen and (max-width: 700px) {
+    .container {
+        align-items: center;
+    }
+    .main {
+        margin-top: 0px;
+    }
+    .main input {
+        min-width: 300px;
+    }
+    .mt-0 {
+        margin-top: 0;
+    }
+    #ip {
+        font-size: 2.7em;
+    }
+}
