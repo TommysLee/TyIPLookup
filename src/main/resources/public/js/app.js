@@ -2,6 +2,7 @@ const ipc = document.querySelector("#ip");
 const ipLocation = document.querySelector("#ipLocation");
 const ipText = document.querySelector("#iptext");
 const osc = document.querySelector("#os");
+const version = document.querySelector("#version")
 
 /*
  * IP文本框事件
@@ -32,6 +33,16 @@ function doLookup(ip) {
         ipc.innerHTML = data.ip;
         ipLocation.innerHTML = data.country + " " + data.area;
         osc.innerHTML = "操作系统 " + data.os;
+    });
+}
+
+/**
+ * 获取IP库版本
+ */
+function ipVersion() {
+    doAjax("ip/version", null, (result) => {
+        let v = result.data || "";
+        version.innerHTML = v;
     });
 }
 
@@ -85,4 +96,5 @@ function queryStringify(obj, config) {
  */
 window.onload = function () {
     doLookup();
+    ipVersion();
 };

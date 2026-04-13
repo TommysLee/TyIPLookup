@@ -40,6 +40,14 @@ body {
 .main input {
     min-width: 500px;
 }
+.main .version {
+    position: fixed;
+    left: 0;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+}
 
 @media screen and (min-width: 1000px) {
     .main {

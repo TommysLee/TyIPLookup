@@ -46,7 +46,7 @@ public class QuartzUtil {
                 System.out.println("Class: " + myJobDetail.getJobClass());
                 System.out.println("描述：" + myJobDetail.getDescription());
                 System.out.println("Durable：" + myJobDetail.isDurable());
-                System.out.println("禁止并发执行：" + myJobDetail.isConcurrentExectionDisallowed());
+                System.out.println("禁止并发执行：" + myJobDetail.isConcurrentExecutionDisallowed());
                 System.out.println("允许持久化：" + myJobDetail.isPersistJobDataAfterExecution());
                 JobDataMap jobDataMap = myJobDetail.getJobDataMap();
                 System.out.println("Job DataMap Size：" + jobDataMap.size());
